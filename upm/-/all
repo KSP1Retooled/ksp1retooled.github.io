@@ -17,10 +17,10 @@
     "description": "AMD FSR upscaling and native anti-aliasing for Unity's built-in render pipeline on Windows, through a native plugin that runs AMD's FSR API on Unity's render thread.",
     "maintainers": [],
     "versions": {
-      "0.2.1": "latest"
+      "0.2.2": "latest"
     },
     "time": {
-      "modified": "2026-11-26T04:03:55Z"
+      "modified": "2026-11-29T08:53:11Z"
     },
     "keywords": []
   },
