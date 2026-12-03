@@ -3,7 +3,7 @@
   "_id": "io.github.ksp1retooled.physics",
   "description": "A fork of Unity.Physics designed to perform well for large jointed craft and meant to be used by the native physics interface",
   "dist-tags": {
-    "latest": "0.1.6"
+    "latest": "0.1.7"
   },
   "versions": {
     "0.1.0": {
@@ -180,17 +180,43 @@
         "fileCount": 1774,
         "unpackedSize": 11952559
       }
+    },
+    "0.1.7": {
+      "displayName": "Unity Physics",
+      "category": "Unity",
+      "description": "A fork of Unity.Physics designed to perform well for large jointed craft and meant to be used by the native physics interface",
+      "dependencies": {
+        "com.unity.entities": "6.7.0",
+        "com.unity.test-framework": "1.6.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "keywords": [
+        "unity",
+        "physics"
+      ],
+      "name": "io.github.ksp1retooled.physics",
+      "version": "0.1.7",
+      "_id": "io.github.ksp1retooled.physics@0.1.7",
+      "dist": {
+        "tarball": "https://github.com/KSP1Retooled/Unity.Physics/releases/download/v0.1.7/io.github.ksp1retooled.physics-0.1.7.tgz",
+        "shasum": "f3197be6848b3de4aeba278eeae7df88a460926a",
+        "integrity": "sha512-I7Y709LBbx4A0Mb8FyFbq9+2CnP3GGumvT6uMPoamx8YwLXrM62PbSDtDirBqvamSMT6q5QQWDQwChSigrTHOg==",
+        "fileCount": 1774,
+        "unpackedSize": 11968737
+      }
     }
   },
   "time": {
     "created": "2026-11-20T00:29:48Z",
-    "modified": "2026-11-28T07:38:37Z",
+    "modified": "2026-12-03T03:30:11Z",
     "0.1.0": "2026-11-20T00:29:48Z",
     "0.1.1": "2026-11-20T01:35:22Z",
     "0.1.2": "2026-11-20T02:56:33Z",
     "0.1.3": "2026-11-20T09:31:17Z",
     "0.1.4": "2026-11-21T02:01:18Z",
     "0.1.5": "2026-11-24T07:00:04Z",
-    "0.1.6": "2026-11-28T07:38:37Z"
+    "0.1.6": "2026-11-28T07:38:37Z",
+    "0.1.7": "2026-12-03T03:30:11Z"
   }
 }
