@@ -56,10 +56,10 @@
     "description": "Intel XeSS Super Resolution for Unity's built-in render pipeline on Windows, through a native plugin that runs the SDK on Unity's render thread.",
     "maintainers": [],
     "versions": {
-      "0.1.1": "latest"
+      "0.1.2": "latest"
     },
     "time": {
-      "modified": "2026-11-29T08:53:13Z"
+      "modified": "2026-12-05T08:49:40Z"
     },
     "keywords": []
   }

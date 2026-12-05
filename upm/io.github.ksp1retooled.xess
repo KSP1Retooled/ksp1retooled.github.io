@@ -3,7 +3,7 @@
   "_id": "io.github.ksp1retooled.xess",
   "description": "Intel XeSS Super Resolution for Unity's built-in render pipeline on Windows, through a native plugin that runs the SDK on Unity's render thread.",
   "dist-tags": {
-    "latest": "0.1.1"
+    "latest": "0.1.2"
   },
   "versions": {
     "0.1.0": {
@@ -37,12 +37,29 @@
         "fileCount": 61,
         "unpackedSize": 78428607
       }
+    },
+    "0.1.2": {
+      "name": "io.github.ksp1retooled.xess",
+      "version": "0.1.2",
+      "displayName": "XeSS",
+      "description": "Intel XeSS Super Resolution for Unity's built-in render pipeline on Windows, through a native plugin that runs the SDK on Unity's render thread.",
+      "unity": "6000.7",
+      "dependencies": {},
+      "_id": "io.github.ksp1retooled.xess@0.1.2",
+      "dist": {
+        "tarball": "https://github.com/KSP1Retooled/Retooled.XeSS/releases/download/v0.1.2/io.github.ksp1retooled.xess-0.1.2.tgz",
+        "shasum": "5bdc1edf950a99c1787136dc52be03192315d0d2",
+        "integrity": "sha512-qbApYkjdQiWme26Oki5hIiLWl0PZ2AC17jGXam5GwsNh6lj8YNmoBpCDRZVCMzsWeFIrAaqmDEzTogtMQlzV9g==",
+        "fileCount": 64,
+        "unpackedSize": 78443297
+      }
     }
   },
   "time": {
     "created": "2026-11-23T06:14:45Z",
-    "modified": "2026-11-29T08:53:13Z",
+    "modified": "2026-12-05T08:49:40Z",
     "0.1.0": "2026-11-23T06:14:45Z",
-    "0.1.1": "2026-11-29T08:53:13Z"
+    "0.1.1": "2026-11-29T08:53:13Z",
+    "0.1.2": "2026-12-05T08:49:40Z"
   }
 }
