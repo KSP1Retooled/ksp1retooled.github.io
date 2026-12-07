@@ -1,9 +1,9 @@
 {
   "name": "io.github.ksp1retooled.native",
   "_id": "io.github.ksp1retooled.native",
-  "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows, Linux and macOS, x86_64.",
+  "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows and Linux on x86_64, and macOS on x86_64 and arm64.",
   "dist-tags": {
-    "latest": "0.1.0"
+    "latest": "0.1.1"
   },
   "versions": {
     "0.1.0": {
@@ -21,11 +21,28 @@
         "fileCount": 32,
         "unpackedSize": 100354
       }
+    },
+    "0.1.1": {
+      "name": "io.github.ksp1retooled.native",
+      "version": "0.1.1",
+      "displayName": "Retooled Native",
+      "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows and Linux on x86_64, and macOS on x86_64 and arm64.",
+      "unity": "6000.7",
+      "dependencies": {},
+      "_id": "io.github.ksp1retooled.native@0.1.1",
+      "dist": {
+        "tarball": "https://github.com/KSP1Retooled/Retooled.Native/releases/download/v0.1.1/io.github.ksp1retooled.native-0.1.1.tgz",
+        "shasum": "a3db47eeac4af45debb2068fdaff9afd9c0cda66",
+        "integrity": "sha512-WBVbG6j7vOmDIAlpbmElOgn8UdBE/aBvdah+kOMcv1r9XNHLfvcZUrNe1QCfr8D9ulqrX8Z3cz//ouMTjnBSfw==",
+        "fileCount": 32,
+        "unpackedSize": 163364
+      }
     }
   },
   "time": {
     "created": "2026-11-24T05:18:28Z",
-    "modified": "2026-11-24T05:18:28Z",
-    "0.1.0": "2026-11-24T05:18:28Z"
+    "modified": "2026-12-07T22:57:51Z",
+    "0.1.0": "2026-11-24T05:18:28Z",
+    "0.1.1": "2026-12-07T22:57:51Z"
   }
 }

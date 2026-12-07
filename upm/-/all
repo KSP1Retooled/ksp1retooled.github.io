@@ -26,13 +26,13 @@
   },
   "io.github.ksp1retooled.native": {
     "name": "io.github.ksp1retooled.native",
-    "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows, Linux and macOS, x86_64.",
+    "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows and Linux on x86_64, and macOS on x86_64 and arm64.",
     "maintainers": [],
     "versions": {
-      "0.1.0": "latest"
+      "0.1.1": "latest"
     },
     "time": {
-      "modified": "2026-11-24T05:18:28Z"
+      "modified": "2026-12-07T22:57:51Z"
     },
     "keywords": []
   },
