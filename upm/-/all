@@ -41,10 +41,10 @@
     "description": "A fork of Unity.Physics designed to perform well for large jointed craft and meant to be used by the native physics interface",
     "maintainers": [],
     "versions": {
-      "0.1.7": "latest"
+      "0.1.8": "latest"
     },
     "time": {
-      "modified": "2026-12-03T03:30:11Z"
+      "modified": "2026-12-09T06:09:58Z"
     },
     "keywords": [
       "unity",
