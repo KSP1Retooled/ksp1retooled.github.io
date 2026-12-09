@@ -1,0 +1,49 @@
+{
+  "name": "io.github.ksp1retooled.mdi",
+  "_id": "io.github.ksp1retooled.mdi",
+  "description": "Native plugin enabling true Multi-Draw Indirect (MDI) for Unity. Batches multiple DrawProceduralIndirect calls into a single GPU command. Supports D3D11 (NvAPI), D3D12 (ExecuteIndirect), Vulkan (vkCmdDrawIndexedIndirect), OpenGL ES 3.1+ and OpenGL Core (glMultiDrawElementsIndirect).",
+  "dist-tags": {
+    "latest": "1.0.0"
+  },
+  "versions": {
+    "1.0.0": {
+      "name": "io.github.ksp1retooled.mdi",
+      "version": "1.0.0",
+      "displayName": "Unity Multi-Draw Indirect Plugin",
+      "description": "Native plugin enabling true Multi-Draw Indirect (MDI) for Unity. Batches multiple DrawProceduralIndirect calls into a single GPU command. Supports D3D11 (NvAPI), D3D12 (ExecuteIndirect), Vulkan (vkCmdDrawIndexedIndirect), OpenGL ES 3.1+ and OpenGL Core (glMultiDrawElementsIndirect).",
+      "unity": "6000.0",
+      "author": {
+        "name": "Denis Zhukov",
+        "url": "https://github.com/saivs"
+      },
+      "keywords": [
+        "rendering",
+        "gpu-driven",
+        "multi-draw-indirect",
+        "MDI",
+        "indirect-rendering",
+        "native-plugin"
+      ],
+      "samples": [
+        {
+          "displayName": "MDI Test",
+          "description": "Simple grid of procedural quads rendered via MDI with draw mode comparison (MDI vs ProceduralIndirect loop vs RenderPrimitivesIndexedIndirect).",
+          "path": "Samples~/MDITest"
+        }
+      ],
+      "_id": "io.github.ksp1retooled.mdi@1.0.0",
+      "dist": {
+        "tarball": "https://github.com/KSP1Retooled/com.saivs.plugin.mdi/releases/download/v1.0.0/io.github.ksp1retooled.mdi-1.0.0.tgz",
+        "shasum": "948f219719f535a273c6fc07c1714bb7739b3161",
+        "integrity": "sha512-qJHnvnfSCKUKC+TgbkPo87W3G2fJtvPnbhfUjXOC+DoemZpLzlNHDjr2u63MmnAgQo3R3CNcTEf4E1fHoXXKHQ==",
+        "fileCount": 105,
+        "unpackedSize": 2412015
+      }
+    }
+  },
+  "time": {
+    "created": "2026-12-09T06:21:48Z",
+    "modified": "2026-12-09T06:21:48Z",
+    "1.0.0": "2026-12-09T06:21:48Z"
+  }
+}

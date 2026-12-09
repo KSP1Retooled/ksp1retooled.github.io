@@ -52,6 +52,42 @@
     },
     {
       "package": {
+        "name": "io.github.ksp1retooled.mdi",
+        "scope": "",
+        "description": "Native plugin enabling true Multi-Draw Indirect (MDI) for Unity. Batches multiple DrawProceduralIndirect calls into a single GPU command. Supports D3D11 (NvAPI), D3D12 (ExecuteIndirect), Vulkan (vkCmdDrawIndexedIndirect), OpenGL ES 3.1+ and OpenGL Core (glMultiDrawElementsIndirect).",
+        "version": "1.0.0",
+        "keywords": [
+          "rendering",
+          "gpu-driven",
+          "multi-draw-indirect",
+          "MDI",
+          "indirect-rendering",
+          "native-plugin"
+        ],
+        "date": "2026-12-09T06:21:48Z",
+        "publisher": {},
+        "maintainers": [],
+        "links": {
+          "npm": ""
+        },
+        "displayName": "Unity Multi-Draw Indirect Plugin",
+        "author": {
+          "name": "Denis Zhukov",
+          "url": "https://github.com/saivs"
+        }
+      },
+      "score": {
+        "final": 0,
+        "detail": {
+          "quality": 0,
+          "popularity": 0,
+          "maintenance": 0
+        }
+      },
+      "searchScore": 1
+    },
+    {
+      "package": {
         "name": "io.github.ksp1retooled.native",
         "scope": "",
         "description": "Small native helpers for things Unity's C# API doesn't expose, such as whether the GPU shares system memory. Windows and Linux on x86_64, and macOS on x86_64 and arm64.",
@@ -129,6 +165,6 @@
       "searchScore": 1
     }
   ],
-  "total": 5,
-  "time": "2026-12-09T06:09:58Z"
+  "total": 6,
+  "time": "2026-12-09T06:21:48Z"
 }
