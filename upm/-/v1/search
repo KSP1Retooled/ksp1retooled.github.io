@@ -29,10 +29,10 @@
       "package": {
         "name": "io.github.ksp1retooled.fsr",
         "scope": "",
-        "description": "AMD FSR upscaling and native anti-aliasing for Unity's built-in render pipeline on Windows, through a native plugin that runs AMD's FSR API on Unity's render thread.",
-        "version": "0.2.3",
+        "description": "AMD FSR upscaling, native anti-aliasing and frame generation for Unity's built-in render pipeline on Windows, through native plugins that run AMD's FSR API on Unity's render thread.",
+        "version": "0.3.0",
         "keywords": [],
-        "date": "2026-12-02T22:04:21Z",
+        "date": "2026-12-15T02:12:08Z",
         "publisher": {},
         "maintainers": [],
         "links": {
@@ -166,5 +166,5 @@
     }
   ],
   "total": 6,
-  "time": "2026-12-09T06:21:48Z"
+  "time": "2026-12-15T02:12:08Z"
 }
