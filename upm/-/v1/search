@@ -116,12 +116,12 @@
         "name": "io.github.ksp1retooled.physics",
         "scope": "",
         "description": "A fork of Unity.Physics designed to perform well for large jointed craft and meant to be used by the native physics interface",
-        "version": "0.1.8",
+        "version": "0.1.9",
         "keywords": [
           "unity",
           "physics"
         ],
-        "date": "2026-12-09T06:09:58Z",
+        "date": "2026-12-25T19:28:22Z",
         "publisher": {},
         "maintainers": [],
         "links": {
@@ -166,5 +166,5 @@
     }
   ],
   "total": 6,
-  "time": "2026-12-15T02:12:08Z"
+  "time": "2026-12-25T19:28:22Z"
 }
