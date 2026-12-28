@@ -3,7 +3,7 @@
   "_id": "io.github.ksp1retooled.mdi",
   "description": "Native plugin enabling true Multi-Draw Indirect (MDI) for Unity. Batches multiple DrawProceduralIndirect calls into a single GPU command. Supports D3D11 (NvAPI), D3D12 (ExecuteIndirect), Vulkan (vkCmdDrawIndexedIndirect), OpenGL ES 3.1+ and OpenGL Core (glMultiDrawElementsIndirect).",
   "dist-tags": {
-    "latest": "1.0.0"
+    "latest": "1.0.1"
   },
   "versions": {
     "1.0.0": {
@@ -39,11 +39,46 @@
         "fileCount": 105,
         "unpackedSize": 2412015
       }
+    },
+    "1.0.1": {
+      "name": "io.github.ksp1retooled.mdi",
+      "version": "1.0.1",
+      "displayName": "Unity Multi-Draw Indirect Plugin",
+      "description": "Native plugin enabling true Multi-Draw Indirect (MDI) for Unity. Batches multiple DrawProceduralIndirect calls into a single GPU command. Supports D3D11 (NvAPI), D3D12 (ExecuteIndirect), Vulkan (vkCmdDrawIndexedIndirect), OpenGL ES 3.1+ and OpenGL Core (glMultiDrawElementsIndirect).",
+      "unity": "6000.0",
+      "author": {
+        "name": "Denis Zhukov",
+        "url": "https://github.com/saivs"
+      },
+      "keywords": [
+        "rendering",
+        "gpu-driven",
+        "multi-draw-indirect",
+        "MDI",
+        "indirect-rendering",
+        "native-plugin"
+      ],
+      "samples": [
+        {
+          "displayName": "MDI Test",
+          "description": "Simple grid of procedural quads rendered via MDI with draw mode comparison (MDI vs ProceduralIndirect loop vs RenderPrimitivesIndexedIndirect).",
+          "path": "Samples~/MDITest"
+        }
+      ],
+      "_id": "io.github.ksp1retooled.mdi@1.0.1",
+      "dist": {
+        "tarball": "https://github.com/KSP1Retooled/com.saivs.plugin.mdi/releases/download/v1.0.1/io.github.ksp1retooled.mdi-1.0.1.tgz",
+        "shasum": "3a2c4cb8f033bd15d888c9cd429342d5b162364e",
+        "integrity": "sha512-nmNGb/jsMFSlQTXpH7WwRACMSXxeJGiizhKPZwJps93mhByXCMBxZNWIYvPC/O/oCQvvQ9YOqFMktyKlvi5FMA==",
+        "fileCount": 105,
+        "unpackedSize": 1189854
+      }
     }
   },
   "time": {
     "created": "2026-12-09T06:21:48Z",
-    "modified": "2026-12-09T06:21:48Z",
-    "1.0.0": "2026-12-09T06:21:48Z"
+    "modified": "2026-12-28T18:18:46Z",
+    "1.0.0": "2026-12-09T06:21:48Z",
+    "1.0.1": "2026-12-28T18:18:46Z"
   }
 }

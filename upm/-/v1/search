@@ -55,7 +55,7 @@
         "name": "io.github.ksp1retooled.mdi",
         "scope": "",
         "description": "Native plugin enabling true Multi-Draw Indirect (MDI) for Unity. Batches multiple DrawProceduralIndirect calls into a single GPU command. Supports D3D11 (NvAPI), D3D12 (ExecuteIndirect), Vulkan (vkCmdDrawIndexedIndirect), OpenGL ES 3.1+ and OpenGL Core (glMultiDrawElementsIndirect).",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "keywords": [
           "rendering",
           "gpu-driven",
@@ -64,7 +64,7 @@
           "indirect-rendering",
           "native-plugin"
         ],
-        "date": "2026-12-09T06:21:48Z",
+        "date": "2026-12-28T18:18:46Z",
         "publisher": {},
         "maintainers": [],
         "links": {
@@ -166,5 +166,5 @@
     }
   ],
   "total": 6,
-  "time": "2026-12-25T19:28:22Z"
+  "time": "2026-12-28T18:18:46Z"
 }
