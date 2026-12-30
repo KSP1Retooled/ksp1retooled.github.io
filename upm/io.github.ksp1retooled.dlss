@@ -3,7 +3,7 @@
   "_id": "io.github.ksp1retooled.dlss",
   "description": "NVIDIA DLSS Super Resolution and DLAA for Unity's built-in render pipeline on Windows, through a native plugin that runs NVIDIA's Streamline SDK on Unity's render thread.",
   "dist-tags": {
-    "latest": "0.1.1"
+    "latest": "0.1.2"
   },
   "versions": {
     "0.1.0": {
@@ -37,12 +37,29 @@
         "fileCount": 84,
         "unpackedSize": 2591155
       }
+    },
+    "0.1.2": {
+      "name": "io.github.ksp1retooled.dlss",
+      "version": "0.1.2",
+      "displayName": "DLSS",
+      "description": "NVIDIA DLSS Super Resolution and DLAA for Unity's built-in render pipeline on Windows, through a native plugin that runs NVIDIA's Streamline SDK on Unity's render thread.",
+      "unity": "6000.7",
+      "dependencies": {},
+      "_id": "io.github.ksp1retooled.dlss@0.1.2",
+      "dist": {
+        "tarball": "https://github.com/KSP1Retooled/Retooled.DLSS/releases/download/v0.1.2/io.github.ksp1retooled.dlss-0.1.2.tgz",
+        "shasum": "663f732575294a682c4cf8c91f919e5d48c259cf",
+        "integrity": "sha512-n4mNTt626dZZBHxTsti8IwCHn0rANpdzKYAH0/L//DDnjXwRPT3pMMx9O1YVzBjVK/X8Q8ctJ/3wiXte7jM5dg==",
+        "fileCount": 84,
+        "unpackedSize": 2591684
+      }
     }
   },
   "time": {
     "created": "2026-11-23T06:19:13Z",
-    "modified": "2026-11-29T08:53:09Z",
+    "modified": "2026-12-30T00:35:52Z",
     "0.1.0": "2026-11-23T06:19:13Z",
-    "0.1.1": "2026-11-29T08:53:09Z"
+    "0.1.1": "2026-11-29T08:53:09Z",
+    "0.1.2": "2026-12-30T00:35:52Z"
   }
 }
